@@ -3,12 +3,16 @@
 Real-Time AI Hand Gesture Recognition
 and Human-Computer Interaction System
 
+## 下載與操作影片
+
+[![觀看操作影片](https://img.shields.io/badge/觀看_操作影片-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](demo/gesture-demo.mp4)
+[![下載 Windows 原始版](https://img.shields.io/badge/下載_Windows_原始版-0078D4?style=for-the-badge)](https://github.com/411211448/AI-Hand-Gesture-Recognition/releases/tag/v1.0.0)
+
+影片展示修正版的操作畫面。下載按鈕連到原始專案的 Windows 執行版。修正版請依[安裝方式](#9-安裝方式)和[執行方式](#10-執行方式)啟動。
 
 ## 操作展示
 
 ![張開手掌啟動虛擬設備](screenshots/open-palm.webp)
-
-[觀看或下載操作示範影片](demo/gesture-demo.mp4)
 
 | 手勢 | 操作截圖 |
 |---|---|
@@ -27,8 +31,6 @@ and Human-Computer Interaction System
 ## 📥 原始專案 Windows 版下載
 
 下方是原始專案發布的執行版。要使用更新後的 `app.py`，請依第 9、10 節從原始碼啟動。
-
-[![Download](https://img.shields.io/badge/下載_Windows_執行版本-0078D4?style=for-the-badge&logo=windows)](https://github.com/411211448/AI-Hand-Gesture-Recognition/releases/tag/v1.0.0)
 
 ### 快速啟動方式
 
