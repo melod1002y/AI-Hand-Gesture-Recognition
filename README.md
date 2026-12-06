@@ -1,0 +1,185 @@
+# AI 智慧手勢辨識與人機互動系統
+
+Real-Time AI Hand Gesture Recognition
+and Human-Computer Interaction System
+
+## 操作展示
+
+![張開手掌啟動虛擬設備](screenshots/open-palm.webp)
+
+張開手掌後，面板顯示設備運作中、輸出功率 50%，並記錄啟動指令。
+ 
+[觀看或下載操作示範影片](demo/gesture-demo.mp4)
+
+
+## 1. 專案背景與研究動機
+
+本專案結合人工智慧、電腦視覺與人機互動技術，
+透過即時影像擷取與手部關鍵點偵測，
+建立無接觸式智慧設備控制系統。
+
+系統採用 MediaPipe 預訓練模型進行手勢分類，
+並探討多幀多數決與信心門檻機制
+對辨識效能的影響。
+
+## 2. 系統功能
+
+- 即時攝影機影像擷取
+- 21 個手部關鍵點追蹤
+- 七種 AI 手勢分類
+- 虛擬智慧設備控制
+- 手勢時間穩定機制
+- 即時 FPS 與模型推論時間監測
+- 歷史操作紀錄
+- 繁體中文 GUI 操作介面
+- 實驗數據蒐集與視覺化分析
+
+## 3. 系統架構
+
+```mermaid
+flowchart TD
+    A[攝影機影像擷取] --> B[OpenCV 影像處理]
+    B --> C[MediaPipe AI 模型]
+    C --> D[手部關鍵點擷取]
+    C --> E[手勢分類]
+    E --> F[時間穩定判斷]
+    F --> G[智慧設備控制]
+    G --> H[GUI 操作介面]
+    E --> I[實驗數據蒐集]
+    I --> J[效能評估與分析]
+```
+
+## 4. 使用技術
+
+| 技術 | 用途 |
+|---|---|
+| Python | 系統開發 |
+| OpenCV | 即時影像處理 |
+| MediaPipe | AI 手勢辨識 |
+| NumPy | 數值運算 |
+| Pandas | 實驗數據處理 |
+| Scikit-learn | 分類效能評估 |
+| Matplotlib | 數據視覺化 |
+| CustomTkinter | GUI 介面開發 |
+
+## 5. 手勢控制功能
+
+| 手勢 | 控制功能 |
+|---|---|
+| 張開手掌 | 啟動設備 |
+| 握拳 | 關閉設備 |
+| 比讚 | 增加輸出功率 |
+| 倒讚 | 降低輸出功率 |
+| 剪刀手 | 切換運作模式 |
+| 食指向上 | 切換智慧照明 |
+| 愛你手勢 | 系統重置 |
+
+## 6. 研究實驗設計
+
+本研究比較三種手勢辨識方法：
+
+- A：單幀辨識
+- B：15 幀多數決辨識
+- C：15 幀多數決搭配 70% 信心門檻
+
+實驗包含七種手勢，每種測試十次，
+共 70 組測試及 1,050 幀辨識資料。
+
+## 7. 實驗結果
+
+| 辨識方法 | 準確率 |
+|---|---:|
+| Single Frame | 88.57% |
+| Majority Voting | 88.57% |
+| Voting + Confidence | 81.43% |
+
+平均模型推論時間：9.46 ms
+
+![Method Comparison](results_advanced/method_comparison.webp)
+
+![Gesture Comparison](results_advanced/gesture_comparison.webp)
+
+[逐幀資料](results_advanced/frame_results.csv) · [方法比較 CSV](results_advanced/method_comparison.csv) · [信心門檻分析](results_threshold/threshold_analysis.webp)
+
+## 8. 研究發現
+
+本次實驗發現，多幀多數決機制並未提升
+整體辨識準確率，而加入 70% 信心門檻後，
+準確率下降約 7.14 個百分點。
+
+此結果顯示信心門檻的設定可能影響
+系統辨識與拒絕判斷之間的平衡。
+
+目前實驗規模有限，尚需透過不同使用者、
+光線、距離及獨立測試資料進一步驗證。
+
+## 9. 安裝方式
+
+建議使用 Python 3.10。
+
+```bash
+pip install -r requirements.txt
+```
+
+下載手勢辨識模型：
+
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+
+下載手部關鍵點模型：
+
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+
+將模型放在專案根目錄。
+
+## 10. 執行方式
+
+啟動智慧手勢辨識系統：
+
+```bash
+python app.py
+```
+
+執行初步辨識實驗：
+
+```bash
+python evaluation.py
+```
+
+執行多方法比較實驗：
+
+```bash
+python evaluation_advanced.py
+```
+
+執行信心門檻分析：
+
+```bash
+python threshold_analysis.py
+```
+
+## 11. 未來研究方向
+
+- 自訂手勢分類模型訓練
+- 不同環境下的辨識強健性分析
+- Edge AI 模型輕量化
+- 嵌入式系統整合
+- IoT 智慧設備實體控制
+- 人機互動控制延遲最佳化
+
+## 12. 開發與研究限制
+
+本系統使用 MediaPipe 預訓練模型，
+並非自行從零訓練深度學習模型。
+
+智慧設備目前採用軟體模擬，
+尚未連接實體硬體。
+
+本專案使用生成式 AI 輔助程式開發，
+並透過實際操作進行功能驗證與數據蒐集。
+
+## 13. 參考資料
+
+- MediaPipe
+- OpenCV
+- Scikit-learn
+- CustomTkinter

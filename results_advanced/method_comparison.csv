@@ -1,0 +1,4 @@
+Method,Accuracy
+Single Frame,88.57142857142857
+Majority Voting,88.57142857142857
+Voting + Confidence,81.42857142857143

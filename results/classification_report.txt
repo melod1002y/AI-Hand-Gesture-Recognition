@@ -1,0 +1,18 @@
+Total tests: 70
+Accuracy: 55.71%
+Average inference: 8.28 ms
+
+              precision    recall  f1-score   support
+
+ Closed_Fist       1.00      0.90      0.95        10
+   Open_Palm       0.80      0.40      0.53        10
+     Victory       0.89      0.80      0.84        10
+    Thumb_Up       0.00      0.00      0.00        10
+  Thumb_Down       0.90      0.90      0.90        10
+ Pointing_Up       0.90      0.90      0.90        10
+    ILoveYou       0.00      0.00      0.00        10
+     Unknown       0.00      0.00      0.00         0
+
+    accuracy                           0.56        70
+   macro avg       0.56      0.49      0.52        70
+weighted avg       0.64      0.56      0.59        70
