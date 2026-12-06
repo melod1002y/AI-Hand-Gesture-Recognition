@@ -3,15 +3,46 @@
 Real-Time AI Hand Gesture Recognition
 and Human-Computer Interaction System
 
+
 ## 操作展示
 
 ![張開手掌啟動虛擬設備](screenshots/open-palm.webp)
 
-張開手掌後，面板顯示設備運作中、輸出功率 50%，並記錄啟動指令。
- 
 [觀看或下載操作示範影片](demo/gesture-demo.mp4)
 
+| 手勢 | 操作截圖 |
+|---|---|
+| 張開手掌 | [啟動設備](screenshots/open-palm.webp) |
+| 握拳 | [關閉設備](screenshots/closed-fist.webp) |
+| 比讚 | [辨識比讚](screenshots/thumb-up.webp) |
+| 倒讚 | [辨識倒讚](screenshots/thumb-down.webp) |
+| 剪刀手 | [辨識剪刀手](screenshots/victory.webp) |
+| 食指向上 | [切換照明](screenshots/pointing-up.webp) |
+| Rock 手勢 | [系統重置](screenshots/i-love-you.webp) |
 
+## 專案來源與本版修改
+
+本版本以 [原始手勢辨識專案](https://github.com/411211448/AI-Hand-Gesture-Recognition) 為基礎。這個版本新增七張實際操作截圖和示範影片，並更新 `app.py` 的攝影機啟停與歷史操作紀錄。評估資料與圖表沿用原始專案。
+
+## 📥 原始專案 Windows 版下載
+
+下方是原始專案發布的執行版。要使用更新後的 `app.py`，請依第 9、10 節從原始碼啟動。
+
+[![Download](https://img.shields.io/badge/下載_Windows_執行版本-0078D4?style=for-the-badge&logo=windows)](https://github.com/411211448/AI-Hand-Gesture-Recognition/releases/tag/v1.0.0)
+
+### 快速啟動方式
+
+1. 點擊上方下載按鈕。
+2. 下載 AI-Gesture-Windows-v3.zip。
+3. 將壓縮檔完整解壓縮。
+4. 雙擊 AI-Gesture-v3.exe。
+5. 點擊「啟動攝影機」即可操作。
+
+本系統提供 Windows 繁體中文執行版本，無須另外安裝 Python。
+
+注意：請保留 `_internal` 資料夾。
+
+---
 ## 1. 專案背景與研究動機
 
 本專案結合人工智慧、電腦視覺與人機互動技術，
@@ -95,11 +126,9 @@ flowchart TD
 
 平均模型推論時間：9.46 ms
 
-![Method Comparison](results_advanced/method_comparison.webp)
+![Method Comparison](results_advanced/method_comparison.png)
 
-![Gesture Comparison](results_advanced/gesture_comparison.webp)
-
-[逐幀資料](results_advanced/frame_results.csv) · [方法比較 CSV](results_advanced/method_comparison.csv) · [信心門檻分析](results_threshold/threshold_analysis.webp)
+![Gesture Comparison](results_advanced/gesture_comparison.png)
 
 ## 8. 研究發現
 

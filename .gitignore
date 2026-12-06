@@ -1,14 +1,23 @@
+
+# Python virtual environment
 .venv/
-.venv_build/
 venv/
+
+# Python cache
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+
+# IDE settings
 .vscode/
 .idea/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Private information
 .env
-build/
-dist/
-*.exe
+
+# Pretrained model files
 *.task
