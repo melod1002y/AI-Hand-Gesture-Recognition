@@ -6,9 +6,9 @@ and Human-Computer Interaction System
 ## 下載與操作影片
 
 <a href="demo/gesture-demo.mp4"><img alt="觀看操作影片" src="https://img.shields.io/badge/觀看_操作影片-DC2626?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" width="260"></a><br>
-<a href="https://github.com/411211448/AI-Hand-Gesture-Recognition/releases/tag/v1.0.0"><img alt="下載 Windows 原始版" src="https://img.shields.io/badge/下載_Windows_原始版-0078D4?style=for-the-badge" width="300"></a><br>
+<a href="https://github.com/melod1002y/AI-Hand-Gesture-Recognition/releases"><img alt="Windows 下載頁" src="https://img.shields.io/badge/Windows_下載頁-0078D4?style=for-the-badge" width="300"></a><br>
 
-影片展示修正版的操作畫面。下載按鈕連到原始專案的 Windows 執行版。修正版請依[安裝方式](#9-安裝方式)和[執行方式](#10-執行方式)啟動。
+影片展示修正版的操作畫面。本專案的 Windows 安裝包待發布。修正版請依[安裝方式](#9-安裝方式)和[執行方式](#10-執行方式)啟動。
 
 ## 操作展示
 
@@ -28,9 +28,9 @@ and Human-Computer Interaction System
 
 本版本以 [原始手勢辨識專案](https://github.com/411211448/AI-Hand-Gesture-Recognition) 為基礎。這個版本新增七張實際操作截圖和示範影片，並更新 `app.py` 的攝影機啟停與歷史操作紀錄。評估資料與圖表沿用原始專案。
 
-## 📥 原始專案 Windows 版下載
+## 📥 Windows 版下載與啟動
 
-下方是原始專案發布的執行版。要使用更新後的 `app.py`，請依第 9、10 節從原始碼啟動。
+本專案發布 Windows ZIP 後，可從上方的 Windows 下載頁取得。要使用更新後的 `app.py`，請依第 9、10 節從原始碼啟動。
 
 ### 快速啟動方式
 
